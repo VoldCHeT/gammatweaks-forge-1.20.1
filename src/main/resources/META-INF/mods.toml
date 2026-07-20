@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="gammatweaks"
+version="1.0.0"
+displayName="Gamma Tweaks"
+logoFile="logo.png"
+authors="Smallinger (ported by user)"
+description='''Gamma / Brightness / Night Vision mod, making it easy to see in the dark.'''
+
+[[mixins]]
+config="gammatweaks.mixins.json"
+
+[[dependencies.gammatweaks]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.gammatweaks]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

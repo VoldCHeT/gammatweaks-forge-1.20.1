@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "com.github.smallinger.gammatweaks.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "gammatweaks.refmap.json",
+  "client": [
+    "MixinOptions",
+    "MixinOptionInstance",
+    "MixinLightmapTextureManager",
+    "MixinFogRenderer",
+    "MixinGameRenderer",
+    "MixinMobEffectTextureManager",
+    "TextureAtlasHolderAccessor",
+    "MixinMinecraft",
+    "MixinMobEffectUtil",
+    "MixinClientPacketListener"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
